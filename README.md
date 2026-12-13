@@ -82,7 +82,23 @@ Admins can review, update, and resolve appeals.
 
 ---
 
-Both servers must run simultaneously.
+## Run it
+
+Both servers must run at the same time, in two terminals.
+
+```bash
+# terminal 1: backend on http://localhost:5000
+cd backend
+npm install
+node src/index.js
+
+# terminal 2: frontend
+cd frontend
+npm install
+npm run dev
+```
+
+Sample input files are in `backend/src/data/sample/` (earnings, ratings and penalties for 15 days).
 
 ---
 
@@ -125,4 +141,4 @@ Both servers must run simultaneously.
 ---
 
 ## License
-This project is for educational purposes.
+MIT
